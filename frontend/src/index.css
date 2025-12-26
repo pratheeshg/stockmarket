@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Off-White / Light Finance Theme */
+:root {
+  --bg-dark: #F3F4F6;
+  /* Off-white (gray-100) */
+  --bg-card: #FFFFFF;
+  /* Pure white */
+  --text-primary: #111827;
+  /* Dark Gray (gray-900) */
+  --text-secondary: #6B7280;
+  /* Medium Gray (gray-500) */
+  --accent-green: #059669;
+  /* Emerald 600 */
+  --accent-red: #DC2626;
+  /* Red 600 */
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.table-head {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
